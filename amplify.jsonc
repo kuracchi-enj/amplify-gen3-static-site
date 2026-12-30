@@ -1,0 +1,7 @@
+{
+  "name": "amplify-gen3-static-demo",
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
